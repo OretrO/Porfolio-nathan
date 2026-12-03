@@ -63,6 +63,7 @@ export const facts = [
 export const skillGroups = [
   { label: { fr: 'Web', en: 'Web' }, items: ['React', 'JavaScript', 'PHP', 'Laravel', 'Blade', 'HTML', 'CSS', 'Tailwind CSS'] },
   { label: { fr: 'Logiciel', en: 'Software' }, items: ['Java', 'JavaFX', 'JUnit', 'Python'] },
+  { label: { fr: 'QA', en: 'QA' }, items: ['Selenium', 'Robot Framework', 'GitLab CI/CD'] },
   { label: { fr: 'Données', en: 'Data' }, items: ['SQLite', 'SQL', 'PostgreSQL', 'MySQL', 'MusicXML'] },
   { label: { fr: 'Outils', en: 'Tools' }, items: ['Git', 'GitLab', 'GitHub', 'Gradle', 'Vite'] },
   { label: { fr: 'Systèmes', en: 'Systems' }, items: ['Linux', 'Windows'] },

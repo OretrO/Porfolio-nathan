@@ -81,8 +81,8 @@ export default function ProjectPage({ slug }) {
 
       <header className="project-head">
         <p className="project-kicker mono">
-          {pick(project.kind)} <span aria-hidden="true">—</span> {pick(project.context)}{' '}
-          <span aria-hidden="true">—</span> {project.year}
+          {pick(project.kind)} <span aria-hidden="true">·</span> {pick(project.context)}{' '}
+          <span aria-hidden="true">·</span> {project.year}
         </p>
         <h1 className="project-title" tabIndex={-1} style={{ viewTransitionName: `title-${project.slug}` }}>
           {title}
@@ -104,11 +104,6 @@ export default function ProjectPage({ slug }) {
           <div className="project-shot project-shot--cover" style={{ viewTransitionName: 'project-media' }}>
             <ProjectVisual project={project} />
           </div>
-        )}
-        {project.image && (
-          <figcaption className="mono">
-            {t('project.screenshot', { title })}. <span className="project-enlarge">{t('project.enlarge')} <Arrow dir="out" /></span>
-          </figcaption>
         )}
       </figure>
 
@@ -161,7 +156,7 @@ export default function ProjectPage({ slug }) {
 
       <Link to={projectPath(next.slug)} className="next-project">
         <span className="next-label mono">
-          {t('project.next')} <span aria-hidden="true">— {projectNumber(next)} / {pad(projects.length)}</span>
+          {t('project.next')} <span aria-hidden="true">· {projectNumber(next)} / {pad(projects.length)}</span>
         </span>
         <span className="next-title">
           {pick(next.title)} <Arrow />

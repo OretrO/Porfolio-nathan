@@ -5,8 +5,8 @@
 export const translations = {
   fr: {
     meta: {
-      title: 'Nathan Plouvin — Développeur web et logiciel',
-      projectTitle: '{title} — Nathan Plouvin',
+      title: 'Nathan Plouvin · Développeur web et logiciel',
+      projectTitle: '{title} · Nathan Plouvin',
     },
     skip: 'Aller au contenu',
     nav: {
@@ -98,8 +98,8 @@ export const translations = {
 
   en: {
     meta: {
-      title: 'Nathan Plouvin — Web and software developer',
-      projectTitle: '{title} — Nathan Plouvin',
+      title: 'Nathan Plouvin · Web and software developer',
+      projectTitle: '{title} · Nathan Plouvin',
     },
     skip: 'Skip to content',
     nav: {

@@ -110,18 +110,6 @@
   cursor: default;
 }
 
-.project-media figcaption {
-  color: var(--ink-2);
-  text-align: center;
-}
-
-.project-enlarge {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  color: var(--ink);
-}
-
 /* ---------- Cartel + texte ---------- */
 
 .project-body {
@@ -207,19 +195,8 @@
 }
 
 .feature-list li {
-  position: relative;
-  padding: 12px 0 12px 30px;
+  padding: 12px 0;
   border-bottom: 1px solid var(--rule);
-}
-
-.feature-list li::before {
-  content: '';
-  position: absolute;
-  top: 1.3em;
-  left: 0;
-  width: 16px;
-  height: 2px;
-  background: var(--accent);
 }
 
 .project-related {
