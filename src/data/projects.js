@@ -5,6 +5,7 @@ import pacmanImg from '../assets/projects/Pacman.png'
 import bombermanImg from '../assets/projects/bomberman.png'
 import stockImg from '../assets/projects/gestion-stock.png'
 import siteImg from '../assets/projects/SiteHTML.png'
+import jobTrackerImg from '../assets/projects/jobtracker.png'
 
 /*
  * Tous les projets du portfolio, dans l'ordre d'affichage.
@@ -16,6 +17,34 @@ import siteImg from '../assets/projects/SiteHTML.png'
  * - `related` pointe vers le slug d'un projet lié (facultatif).
  */
 export const projects = [
+  {
+    slug: 'jobtracker',
+    title: { fr: 'JobTracker', en: 'JobTracker' },
+    kind: { fr: 'Application web', en: 'Web app' },
+    context: { fr: 'Projet perso', en: 'Personal project' },
+    year: '2026–27',
+    team: null,
+    stack: ['Java', 'Spring Boot', 'SQLite', 'JUnit'],
+    tools: ['Gradle', 'Podman', 'Git', 'GitHub'],
+    repo: 'https://github.com/OretrO/jobtracker',
+    image: jobTrackerImg,
+    tagline: {
+      fr: 'Un outil pour suivre mes candidatures de stage et d’alternance, sans rien oublier.',
+      en: 'A tool to track my internship and work-study applications, without losing track of any.',
+    },
+    summary: {
+      fr: 'Une application Spring Boot pour suivre ses candidatures : les entreprises et leurs contacts, le statut de chaque candidature, l’historique des échanges, les relances à faire et des statistiques. Elle tourne en local ou dans un conteneur Podman.',
+      en: 'A Spring Boot application to keep track of job applications: companies and their contacts, the status of each application, the history of exchanges, follow-ups to send and statistics. It runs locally or in a Podman container.',
+    },
+    features: {
+      fr: ['Statuts avec transitions contrôlées', 'Historique des échanges par candidature', 'Détection quotidienne des relances et brouillon d’email', 'Taux de réponse et d’entretien'],
+      en: ['Statuses with controlled transitions', 'Exchange history for each application', 'Daily follow-up detection with an email draft', 'Response and interview rates'],
+    },
+    learned: {
+      fr: 'Structurer une application Spring Boot en couches (entités, services, contrôleurs, DTO), isoler les règles métier pour les tester sans Spring, et injecter l’horloge pour tester ce qui dépend de la date.',
+      en: 'Structuring a Spring Boot application in layers (entities, services, controllers, DTOs), isolating business rules so they can be tested without Spring, and injecting the clock to test date-dependent logic.',
+    },
+  },
   {
     slug: 'lensymphony',
     title: { fr: 'LenSymphony', en: 'LenSymphony' },
