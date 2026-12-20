@@ -63,15 +63,11 @@
 
 .footer-bar {
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-columns: 1fr auto;
   align-items: start;
   gap: 8px var(--gap);
   padding-top: 14px;
   color: var(--ink-2);
-}
-
-.footer-colophon {
-  max-width: 62ch;
 }
 
 .footer-top {
@@ -95,14 +91,5 @@
   .horizon-drawing {
     width: 100%;
     margin-right: 0;
-  }
-
-  .footer-bar {
-    grid-template-columns: 1fr auto;
-  }
-
-  .footer-colophon {
-    grid-column: 1 / -1;
-    grid-row: 2;
   }
 }

@@ -89,8 +89,6 @@ export const translations = {
       newTab: '(nouvel onglet)',
     },
     footer: {
-      colophon: 'Composé en Archivo et IBM Plex Mono. Écrit à la main avec React et Vite.',
-      updated: 'Mis à jour le {date}.',
       top: 'Haut de page',
       horizon: 'Les terrils jumeaux et le chevalement du 11/19, Loos-en-Gohelle.',
     },
@@ -182,8 +180,6 @@ export const translations = {
       newTab: '(new tab)',
     },
     footer: {
-      colophon: 'Set in Archivo and IBM Plex Mono. Hand-written with React and Vite.',
-      updated: 'Last updated {date}.',
       top: 'Back to top',
       horizon: 'The twin slag heaps and headframe of the 11/19 mine, Loos-en-Gohelle.',
     },

@@ -19,7 +19,7 @@ function Horizon({ drawn }) {
 }
 
 export default function Footer() {
-  const { t, locale } = useI18n()
+  const { t } = useI18n()
   const horizonRef = useRef(null)
   const [drawn, setDrawn] = useState(false)
 
@@ -39,10 +39,6 @@ export default function Footer() {
     return () => observer.disconnect()
   }, [])
 
-  const updated = new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'long', year: 'numeric' }).format(
-    new Date(__BUILD_DATE__),
-  )
-
   const backToTop = () => {
     window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? 'auto' : 'smooth' })
     document.querySelector('.brand')?.focus({ preventScroll: true })
@@ -58,9 +54,6 @@ export default function Footer() {
       <div className="footer-bar mono">
         <p>
           © {new Date().getFullYear()} {person.name}
-        </p>
-        <p className="footer-colophon">
-          {t('footer.colophon')} {t('footer.updated', { date: updated })}
         </p>
         <button type="button" className="footer-top" onClick={backToTop}>
           {t('footer.top')} <Arrow dir="up" />
