@@ -24,8 +24,8 @@ export const projects = [
     context: { fr: 'Projet perso', en: 'Personal project' },
     year: '2026–27',
     team: null,
-    stack: ['Java', 'Spring Boot', 'SQLite', 'JUnit'],
-    tools: ['Gradle', 'Podman', 'Git', 'GitHub'],
+    stack: ['Java', 'Spring Boot', 'React', 'TypeScript', 'SQLite', 'JUnit'],
+    tools: ['Gradle', 'Vite', 'Podman', 'Git', 'GitHub'],
     repo: 'https://github.com/OretrO/jobtracker',
     image: jobTrackerImg,
     tagline: {
@@ -33,16 +33,16 @@ export const projects = [
       en: 'A tool to track my internship and work-study applications, without losing track of any.',
     },
     summary: {
-      fr: 'Une application Spring Boot pour suivre ses candidatures : les entreprises et leurs contacts, le statut de chaque candidature, l’historique des échanges, les relances à faire et des statistiques. Elle tourne en local ou dans un conteneur Podman.',
-      en: 'A Spring Boot application to keep track of job applications: companies and their contacts, the status of each application, the history of exchanges, follow-ups to send and statistics. It runs locally or in a Podman container.',
+      fr: 'Une application full stack pour suivre ses candidatures : les entreprises et leurs contacts, le statut de chaque candidature, l’historique des échanges, les relances à faire et des statistiques. Le back est une API REST en Spring Boot, le front une application React en TypeScript. Elle tourne en local ou dans un conteneur Podman.',
+      en: 'A full-stack application to keep track of job applications: companies and their contacts, the status of each application, the history of exchanges, follow-ups to send and statistics. The back end is a Spring Boot REST API and the front end a React app written in TypeScript. It runs locally or in a Podman container.',
     },
     features: {
-      fr: ['Statuts avec transitions contrôlées', 'Historique des échanges par candidature', 'Détection quotidienne des relances et brouillon d’email', 'Taux de réponse et d’entretien'],
-      en: ['Statuses with controlled transitions', 'Exchange history for each application', 'Daily follow-up detection with an email draft', 'Response and interview rates'],
+      fr: ['Statuts avec transitions contrôlées', 'Historique des échanges par candidature', 'Détection quotidienne des relances et brouillon d’email', 'Taux de réponse et d’entretien, graphiques', 'Erreurs de validation affichées champ par champ'],
+      en: ['Statuses with controlled transitions', 'Exchange history for each application', 'Daily follow-up detection with an email draft', 'Response and interview rates, charts', 'Validation errors shown field by field'],
     },
     learned: {
-      fr: 'Structurer une application Spring Boot en couches (entités, services, contrôleurs, DTO), isoler les règles métier pour les tester sans Spring, et injecter l’horloge pour tester ce qui dépend de la date.',
-      en: 'Structuring a Spring Boot application in layers (entities, services, controllers, DTOs), isolating business rules so they can be tested without Spring, and injecting the clock to test date-dependent logic.',
+      fr: 'Structurer une application Spring Boot en couches (entités, services, contrôleurs, DTO), isoler les règles métier pour les tester sans Spring, et injecter l’horloge pour tester ce qui dépend de la date. J’ai aussi migré le front de Thymeleaf + HTMX vers React : écrire d’abord un contrat d’API (routes, formats, erreurs), puis faire évoluer le back et le front séparément sans rien casser.',
+      en: 'Structuring a Spring Boot application in layers (entities, services, controllers, DTOs), isolating business rules so they can be tested without Spring, and injecting the clock to test date-dependent logic. I also migrated the front end from Thymeleaf + HTMX to React: writing an API contract first (routes, formats, errors), then evolving the back end and the front end separately without breaking anything.',
     },
   },
   {

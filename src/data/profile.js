@@ -61,7 +61,7 @@ export const facts = [
  * est calculé à partir de src/data/projects.js.
  */
 export const skillGroups = [
-  { label: { fr: 'Web', en: 'Web' }, items: ['React', 'JavaScript', 'PHP', 'Laravel', 'Blade', 'HTML', 'CSS', 'Tailwind CSS'] },
+  { label: { fr: 'Web', en: 'Web' }, items: ['React', 'JavaScript', 'TypeScript', 'PHP', 'Laravel', 'Blade', 'HTML', 'CSS', 'Tailwind CSS'] },
   { label: { fr: 'Logiciel', en: 'Software' }, items: ['Java', 'Spring Boot', 'JavaFX', 'JUnit', 'Python'] },
   { label: { fr: 'QA', en: 'QA' }, items: ['Selenium', 'Robot Framework', 'GitLab CI/CD'] },
   { label: { fr: 'Données', en: 'Data' }, items: ['SQLite', 'SQL', 'PostgreSQL', 'MySQL', 'MusicXML'] },
